@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+
+msgid "Events"
+msgstr ""
+
+msgid "Event Types"
+msgstr ""
+
+msgid "Event Details"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "New Event Published"
+msgstr ""
